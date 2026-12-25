@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f8f5ed;
+  color: #292c21;
+  font-family: Arial, sans-serif;
+}
+header {
+  padding: 20px 6%;
+  font:
+    bold 26px Georgia,
+    serif;
+  color: #344b30;
+}
+.hero {
+  padding: 65px 7%;
+  color: white;
+  background:
+    linear-gradient(90deg, #263523ed, #26352370),
+    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200&q=80")
+      center/cover #344b30;
+}
+.hero small {
+  letter-spacing: 3px;
+  color: #f0c7a2;
+}
+h1 {
+  font:
+    bold clamp(48px, 8vw, 90px) Georgia,
+    serif;
+  margin: 12px 0;
+}
+nav {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px 12px;
+  position: sticky;
+  top: 0;
+  background: #f8f5ed;
+  z-index: 1;
+}
+button {
+  border: 1px solid #aab49f;
+  background: transparent;
+  color: #344b30;
+  border-radius: 24px;
+  padding: 10px 16px;
+  font-size: 14px;
+  cursor: pointer;
+}
+button.on {
+  background: #344b30;
+  color: white;
+}
+button:focus-visible {
+  outline: 3px solid #ad5738;
+}
+main {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 5% 40px;
+}
+h2 {
+  font:
+    bold 34px Georgia,
+    serif;
+  color: #344b30;
+  border-bottom: 2px solid #ad5738;
+  padding-bottom: 10px;
+}
+h3 {
+  font:
+    bold 23px Georgia,
+    serif;
+  color: #82462f;
+  margin: 25px 0 14px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr));
+  gap: 16px;
+}
+article {
+  border: 1px solid #e2dacb;
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+}
+article img {
+  width: 100%;
+  height: 165px;
+  object-fit: cover;
+  display: block;
+  background: #e6ddcb;
+}
+.info {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  line-height: 1.4;
+}
+.price {
+  color: #a14b2d;
+  font-weight: bold;
+}
+footer {
+  text-align: center;
+  padding: 24px;
+  background: #344b30;
+  color: white;
+  font-size: 14px;
+}
